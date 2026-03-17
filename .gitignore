@@ -1,0 +1,12 @@
+# System Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Git
+.git/
+
+# Temporary
+*.log
+tmp/
